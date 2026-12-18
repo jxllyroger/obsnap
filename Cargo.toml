@@ -1,0 +1,14 @@
+[package]
+name = "obsnap"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight multi-monitor Aero-snap daemon and CLI for Openbox"
+license = "MIT"
+
+[dependencies]
+x11rb = { version = "0.13", features = ["randr"] }
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
